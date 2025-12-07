@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    /* background-color: #f5f6fa; */
+    /* color: #333; */
+    direction: rtl;
+        box-sizing: border-box;
+
+}
+.dashboard{
+    display: grid;
+    grid-template-areas: 
+    'sidebar header header'
+    'sidebar content content'
+    'sidebar cards cards';
+    /* height: 100vh; */
+    background-color: #f5f6fa;
+}
+.sidebar{
+    background-color: #2b3b4e;
+    color: #fff;
+    padding: 2rem 1rem;
+    grid-area: sidebar;
+}
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.sidebar ul li{
+    margin: 1.2rem 0;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+.sidebar a{
+    color: #f2f2f2;
+}
+.sidebar ul li:hover{
+    color: #87b5ff;
+}
+.content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f6fa;
+    grid-area: content;
+}
+.header{
+    background-color: #2e4a62;
+    color: #fff;
+    padding: 1.5rem;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: right;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    grid-area: header;
+}
+.cards{
+    display: block;
+    justify-content: space-around;
+    margin: 2rem;
+    gap: 1rem;
+}
+.card{
+    background-color: #fff;
+    border-radius: 8px;
+    /* width: 100%; */
+    padding: 1.5rem;
+    text-align: right;
+    font-weight: bold;
+    font-size: 16px;
+    color: #2e2e2e;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+.card:hover{
+    transform: translateY(-4px);
+}
+.orders{
+    margin: 0 2rem 2rem 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.orders h3{
+    font-size: 16px;
+    color: #2e4a62;
+    margin-bottom: 1rem;
+}
+.orders table{
+    width: 100%;
+    font-size: 16px;
+    color: #333;
+}
+.orders th,
+.orders td{
+    text-align: right;
+    padding: 0.5rem;
+    border-bottom: 1px solid#eee;
+}
+.orders th{
+    background-color: #f1f3f8;
+    color: #444;
+    font-weight: bold;
+}
+
+.orders tr:hover{
+    background-color: #f0f6ff;
+}
+@media (max-width: 768px) {
+
+    .dashboard{
+        grid-template-areas: 
+        'header'
+        'sidebar'
+        'cards'
+        'content'
+
+        ;
+        flex-direction: column;
+    }
+    .sidebar{
+        width: 100%;
+        text-align: right;
+    }
+    .cards{
+        flex-direction: right;
+    }
+    .card{
+        width: 100%;
+    }
+}

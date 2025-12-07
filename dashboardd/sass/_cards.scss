@@ -1,0 +1,17 @@
+.cards{
+    display: flex;
+    justify-content: space-around;
+    margin: 2rem;
+    gap: 1rem;
+
+    .card{
+        background: $card-bg;
+        border-radius: $border-radius;
+        width: 100%;
+        padding: 1.5rem;
+        text-align: center;
+        font-weight: bold;
+        color: $text-color;
+        @include card-shadow;
+    }
+}
